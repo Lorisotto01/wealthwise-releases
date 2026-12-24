@@ -6,7 +6,7 @@ Questo repository contiene **solo i pacchetti di installazione** delle versioni 
 
 ## Scarica
 
-Ultima versione per Windows: **[WealthWise-Setup.msi](https://github.com/Lorisotto01/wealthwise-releases/releases/latest/download/WealthWise-Setup.msi)**
+Ultima versione per Windows: **[WealthWise-Setup.exe](https://github.com/Lorisotto01/wealthwise-releases/releases/latest/download/WealthWise-Setup.exe)**
 
 Tutte le versioni e le note di rilascio sono nella pagina [Releases](https://github.com/Lorisotto01/wealthwise-releases/releases).
 
@@ -15,10 +15,10 @@ Tutte le versioni e le note di rilascio sono nella pagina [Releases](https://git
 Accanto a ogni installer c'è il file `.sha256` con la sua impronta. Per controllare che il file non sia stato alterato, in PowerShell:
 
 ```powershell
-Get-FileHash .\WealthWise-Setup.msi -Algorithm SHA256
+Get-FileHash .\WealthWise-Setup.exe -Algorithm SHA256
 ```
 
-L'impronta mostrata deve essere uguale a quella contenuta in `WealthWise-Setup.msi.sha256`.
+L'impronta mostrata deve essere uguale a quella contenuta in `WealthWise-Setup.exe.sha256`.
 
 ## Avviso di Windows SmartScreen
 
